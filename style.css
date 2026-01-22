@@ -1,0 +1,204 @@
+body{
+    margin: 100px;
+    padding: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b69393;
+    color: #9c0505;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 30px;
+    color: rgb(90, 6, 59);
+}
+h3{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: sienna ;
+}
+
+h4{
+    text-align: left;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: rgb(151, 98, 187);
+}
+
+label{
+    text-align: center;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: rgb(151, 98, 187);
+}
+
+
+
+span{
+    font-size: 22px;
+    color: rgb(37, 24, 15);
+}
+
+#username{
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 8px solid #976060;
+}
+
+#password{
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 8px solid #976060;
+}
+
+#register{
+    margin-bottom: 20px;
+    padding: 5px;
+    font-size: 20px;
+    background-color: rgb(182, 218, 218);
+    border-radius:20px;
+    border: 5px solid #976060;
+    color: rgb(37, 24, 15);
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #6b3a3a;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #422c2c;
+}
+
+#giris{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #6b3a3a;
+    color: white;
+    cursor: pointer;   
+}
+
+#new_username{
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 8px solid #976060;
+}   
+
+#new_password{
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 8px solid #976060;
+}
+
+.dogum_tarihi input {
+    width: 60px; 
+    text-align: center;
+    padding: 3px;
+    border: 5px solid #976060;
+    border-radius: 5px;
+
+}
+
+.dogum_tarihi {
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 15px;
+    border: 0px solid #976060;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dogum_tarihi select {
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 15px;
+    border: 6px solid #976060;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+#register_submit{
+    text-align: center;
+    text-decoration: none;
+    margin-top: 5px;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #6b3a3a;
+    color: white;
+    cursor: pointer;
+}
+
+#yas{
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 8px solid #976060;
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+}
+
+#yas input {
+    width: 60px; 
+    text-align: center;
+}
+
+#login {
+    text-align: center;
+    margin-top: 20px;
+    padding: 5px 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: #6b3a3a;
+    color: white;
+    cursor: pointer;   
+}
+
+
+
+#yil{
+    margin-bottom: 0px;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 15px;
+    border: 6px solid #976060;
+    display: flex;
+    align-items: center;
+}
+
+.hata-mesaji {
+    color: #ff4d4d;
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: bold;
+    display: none; 
+}
+.input-hata {
+    border: 2px solid #ff4d4d !important;
+}

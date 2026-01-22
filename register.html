@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Ol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <h1>Kayıt Ol </h1>
+    <h3>Lütfen bilgilerinizi giriniz!</h3>
+
+<form action="/register" method="post"> 
+    <label for="new_username">Kullanıcı Adı:</label><br>
+    <input type="text" 
+           id="new_username" 
+           name="username"
+           placeholder="Kullanıcı Adını Yaz" 
+           pattern="(?=\S+$)(?=.*[a-z])(?=.*[A-Z])[a-zA-Z0-9_.]{5,15}"
+           required>
+    <div id="user-hata" style="color: red; font-size: 12px; display: none; margin-top: 5px;"></div>
+    
+    <br><br>
+
+    <label for="new_password">Parola:</label><br>
+    <input type="password" 
+           id="new_password" 
+           name="password"
+           placeholder="Parolayı Yaz" 
+           pattern="(?=\S+$)(?=.*[a-z])(?=.*[A-Z])[a-zA-Z0-9]{6,15}"
+           required>
+    <div id="pass-hata" style="color: red; font-size: 12px; display: none; margin-top: 5px;"></div>
+
+    <br><br>
+
+</form>
+
+
+
+</form>
+
+
+<script>
+function sifreKontrol(sifre) {
+    const bar = document.getElementById('metre-bari');
+    const metin = document.getElementById('metre-metni');
+    let guc = 0;
+
+    if (sifre.length >= 6) guc++; 
+    if (/[A-Z]/.test(sifre)) guc++;
+    if (/[a-z]/.test(sifre)) guc++;
+    if (/[0-9]/.test(sifre)) guc++;  
+
+    if (guc === 0) {
+        bar.style.width = '0%';
+        metin.innerText = '';
+    } else if (guc === 1 || guc === 2) {
+        bar.style.width = '33%';
+        bar.style.backgroundColor = 'red';
+        metin.innerText = 'Zayıf';
+        metin.style.color = 'red';
+    } else if (guc === 3) {
+        bar.style.width = '66%';
+        bar.style.backgroundColor = 'orange';
+        metin.innerText = 'Orta';
+        metin.style.color = 'orange';
+    } else {
+        bar.style.width = '100%';
+        bar.style.backgroundColor = 'green';
+        metin.innerText = 'Güçlü';
+        metin.style.color = 'green';
+    }
+}
+</script>
+
+    <br><br>
+        <label for="yas"><h4>Doğum Tarihi:</label>
+        <div id="dogum_tarihi">
+    </div> 
+        <div class="dogum_tarihi">
+            <select name="Gün">
+                <option value="">Gün</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+                <option value="31">31</option>
+            </select>
+            <span>/</span>
+            <select name="Ay">
+                <option value="">Ay</option>
+                <option value="1">Ocak</option>
+                <option value="2">Şubat</option>
+                <option value="3">Mart</option>
+                <option value="4">Nisan</option>
+                <option value="5">Mayıs</option>
+                <option value="6">Haziran</option>
+                <option value="7">Temmuz</option>
+                <option value="8">Ağustos</option>
+                <option value="9">Eylül</option>
+                <option value="10">Ekim</option>
+                <option value="11">Kasım</option>
+                <option value="12">Aralık</option>
+            </select>
+            <span>/</span>
+                <input type="number" id="yil" name="yil" placeholder="Yıl" min="1950" max="2013">
+        </div>
+
+     
+        <a href="home.html" id="register_submit">Kayıt Ol</a>
+        <br><br>
+        <label for="login"><span>Zaten hesabınız var mı?➡</span></label>
+        <a href="index.html" id="login">Giriş Yap</a>
+        
+
+
+    </form>
+
+    
+<script>
+    // 1. Kutuları ve hata yerlerini bilgisayara tanıtıyoruz
+    const adKutusu = document.getElementById('new_username');
+    const adHata = document.getElementById('user-hata');
+    
+    const sifreKutusu = document.getElementById('new_password');
+    const sifreHata = document.getElementById('pass-hata');
+
+    // 2. Kullanıcı ismini yazarken ne olsun?
+    adKutusu.addEventListener('input', function() {
+        const kural = /^(?=\S+$)(?=.*[a-z])(?=.*[A-Z])[a-zA-Z0-9_.]{5,15}$/;
+        
+        if (!kural.test(adKutusu.value)) {
+            adHata.innerText = "Hata: Büyük-küçük harf zorunlu ve boşluk olamaz!";
+            adHata.style.display = "block"; // Yazıyı göster
+        } else {
+            adHata.style.display = "none";  // Kurala uyarsa yazıyı gizle
+        }
+    });
+
+    // 3. Kullanıcı şifreyi yazarken ne olsun?
+    sifreKutusu.addEventListener('input', function() {
+        const kural = /^(?=\S+$)(?=.*[a-z])(?=.*[A-Z])[a-zA-Z0-9]{6,15}$/;
+        
+        if (!kural.test(sifreKutusu.value)) {
+            sifreHata.innerText = "Hata: Şifrede sembol ve boşluk olamaz!";
+            sifreHata.style.display = "block";
+        } else {
+            sifreHata.style.display = "none";
+        }
+    });
+</script>
+</body>
+
+    
+</html>
